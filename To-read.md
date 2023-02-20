@@ -1,1 +1,2 @@
 - [ ] https://realpython.com/python-filter-function/
+- [ ] https://realpython.com/pandas-iterate-over-rows/
