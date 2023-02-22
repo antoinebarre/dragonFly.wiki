@@ -1,2 +1,4 @@
 - [ ] https://realpython.com/python-filter-function/
 - [ ] https://realpython.com/pandas-iterate-over-rows/
+- [ ] https://realpython.com/how-to-split-a-python-list-into-chunks/
+- [ ] https://realpython.com/python-multiple-constructors/
